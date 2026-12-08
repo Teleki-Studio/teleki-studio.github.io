@@ -31,9 +31,10 @@ svg { flex-shrink: 0; vertical-align: middle; }
 .site-header { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); background: rgba(20, 11, 31, .6); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); transition: background .2s; }
 .site-header.is-scrolled { background: rgba(20, 11, 31, .92); }
 .header-inner { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-.brand { display: inline-flex; align-items: center; gap: 11px; font-size: 1.5rem; font-weight: 800; letter-spacing: -.8px; line-height: 1; }
-.brand img { object-fit: contain; }
-.brand-dot { color: var(--darkgreen); }
+.brand { display: inline-flex; align-items: center; gap: 11px; font-size: 2rem; font-weight: 800; letter-spacing: -.8px; line-height: 1; }
+.brand img { object-fit: contain; width: 70px; height: 70px; transition: transform .2s; }
+.brand:hover img { transform: scale(1.08); }
+.brand-dot { color: var(--darkgreen); } /**/
 .site-header nav { display: flex; align-items: center; gap: 34px; }
 .site-header nav a { color: var(--muted); font-size: .875rem; font-weight: 600; padding-block: 31px; position: relative; transition: color .2s; white-space: nowrap; }
 .site-header nav a:hover, .site-header nav a[aria-current] { color: #fff; }
@@ -117,11 +118,11 @@ h1 { font-size: clamp(3.4rem, 5.2vw, 4.7rem); line-height: 1.08; font-weight: 80
 details[open] .faq-plus::after { transform: rotate(0); }
 .faq-answer { color: var(--muted); font-size: 1rem; padding: 0 30px 24px 0; }
 .faq-answer a { color: #137706; text-decoration: underline; text-underline-offset: 4px; }
-.site-footer { border-top: 1px solid var(--line); display: flex; align-items: center; gap: 26px; padding-block: 28px; }
+.site-footer { border-top: 1px solid var(--line); display: flex; align-items: center; gap: 34px; padding-block: 34px; }
 .site-footer .brand { font-size: 1.25rem; }
 .site-footer p { color: var(--subtle); font-size: .875rem; }
 .site-footer > a:last-child { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: .875rem; }
-.site-footer > a:last-child .icon { width: 16px; height: 16px; }
+.site-footer > a:last-child .icon { width: 80px; height: 80px; }
 .jetbrains-mono { font-family: "JetBrains Mono", monospace; }
 p {
 	text-wrap:balance;
