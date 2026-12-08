@@ -66,7 +66,19 @@ h1 { font-size: clamp(3.4rem, 5.2vw, 4.7rem); line-height: 1.08; font-weight: 80
 .text-link:hover .icon { transform: translateX(3px); }
 .topic-list { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 32px; color: var(--subtle); font-size: .75rem; }
 .topic-list span + span::before { content: "/"; color: #73b46a; margin-right: 18px; }
-.video-feature { background: rgba(13, 37, 28, 0.72); border: 1px solid rgba(196, 255, 178, 0.22); border-radius: 12px; padding: 9px 9px 3px 9px; box-shadow: 0 24px 80px #06020e55; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); transform: translateY(12px); }
+.video-feature {
+  background: rgba(13, 37, 28, 0.72);
+  border: 1px solid rgba(196, 255, 178, 0.22); 
+  border-radius: 12px; 
+  padding: 9px 9px 3px 9px;
+  box-shadow: 0 24px 80px #06020e55;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  transform: translateY(12px); 
+  margin-inline: auto;
+  max-width: calc(100% - 32px);
+  width: fit-content;
+}
 .video-topline { display: flex; justify-content: space-between; align-items: center; margin: 0 2px 16px; }
 .video-topline > .icon { color: #085e29; width: 20px; height: 20px; }
 .video-topline .eyebrow { font-size: .75rem; letter-spacing: 1.6px; }
@@ -78,12 +90,6 @@ h1 { font-size: clamp(3.4rem, 5.2vw, 4.7rem); line-height: 1.08; font-weight: 80
 .round-link { width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; transition: background .2s; }
 .round-link:hover { background: #20b42855; }
 .round-link .icon { width: 19px; height: 19px; }
-.partners { display: flex; align-items: center; gap: 64px; border-block: 1px solid var(--line); padding: 30px 0; }
-.partners h2 { flex: 0 0 170px; color: var(--subtle); font-size: .75rem; line-height: 1.8; letter-spacing: 1.8px; font-weight: 600; }
-.partner-logos { display: flex; align-items: center; justify-content: space-around; gap: 36px; width: 100%; }
-.partner-logos a { display: flex; align-items: center; justify-content: center; min-height: 44px; opacity: .9; transition: opacity .2s; }
-.partner-logos a:hover { opacity: 1; }
-.partner-logos img { max-width: 135px; max-height: 32px; object-fit: contain; }
 .section-space { padding-block: 72px; }
 .section-heading { align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 15px; width: fit-content; margin-inline: auto; padding: 8px 16px; }
 .section-heading h2, .community-title h2, .faq h2 { margin-top: 11px; font-size: clamp(1.9rem, 3vw, 2.5rem); letter-spacing: -.055em; line-height: 1.2; }
