@@ -12,5 +12,5 @@
        url('../fonts/jetbrains-mono-v24-latin-regular.svg#JetBrainsMono') format('svg'); /* Legacy iOS */
 }
 p {
-  text-wrap: pretty;
+  text-wrap:balanced;
 }
