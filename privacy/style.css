@@ -144,6 +144,6 @@ details[open] .faq-plus::after { transform: rotate(0); }
 @media (max-width: 400px) { .site-header .brand > span { display: none; } h1 { font-size: 2.75rem; } .topic-list { gap: 8px; } .topic-list span + span::before { margin-right: 8px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
 p {
-  text-wrap:balanced;
+  text-wrap:balance;
 }
 

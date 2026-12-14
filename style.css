@@ -128,9 +128,9 @@ details[open] .faq-plus::after { transform: rotate(0); }
 .site-footer > a:last-child { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: .875rem; }
 .site-footer > a:last-child .icon { width: 80px; height: 80px; }
 .jetbrains-mono { font-family: "JetBrains Mono", monospace; }
-p {
+/*p {
 	text-wrap:balance;
-}
+}*/
 /* jetbrains-mono-regular - latin */
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
