@@ -1,7 +1,23 @@
+:root {
+  color-scheme: dark;
+  --text: #f7f4fc;
+  --muted: #c0b6cd;
+  --subtle: #a99ab9;
+  --line: rgba(222, 200, 255, .15);
+  --surface: rgba(21, 13, 32, .72);
+  --purple: #b983ff;
+  --pink: #ed9cce;
+  font-family: "Noto Sans", sans-serif;
+  color: var(--text);
+  background: #160d22;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+
 /* jetbrains-mono-regular - latin */
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
-  font-family: 'JetBrains Mono';
+  font-family: 'JetBrains Mono', monospace;
   font-style: normal;
   font-weight: 400;
   src: url('../fonts/jetbrains-mono-v24-latin-regular.eot'); /* IE9 Compat Modes */
