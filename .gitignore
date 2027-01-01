@@ -1,2 +1,3 @@
 help.txt
 *.env
+.hidden
